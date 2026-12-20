@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsxlabs | AI automation for paperwork-heavy teams</title>
+<meta name="description" content="Opsxlabs builds AI automation for reports, billing, follow-ups and document assistants. Built around your template. You approve before anything goes out.">
+<meta name="theme-color" content="#0a1226">
+<meta property="og:title" content="Opsxlabs | AI automation for paperwork-heavy teams">
+<meta property="og:description" content="Site notes in. Finished report out. Free sample on request.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1226'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%2334d399'%3EOx%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#0a1226;--deep:#101c3a;--cy:#22d3ee;--mint:#34d399;--paper:#f4f7fb;--txt:#e8eef8;--mut:#9db0cc;--dk:#16233f;--dkm:#52607a;--rule:#d5deea;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 var(--sans);color:var(--dk);background:var(--paper)}
+a{color:inherit}a:focus-visible,.btn:focus-visible{outline:3px solid var(--cy);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0;letter-spacing:-.015em}
+h1{font-size:clamp(2.5rem,5.6vw,4.2rem)}h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:62ch}
+.g{background:linear-gradient(90deg,var(--cy),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* hero */
+.hero{background:var(--ink);color:var(--txt);position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:760px;height:760px;background:radial-gradient(circle,rgba(34,211,238,.22),transparent 62%);z-index:-1}
+.hero::after{content:"";position:absolute;left:-12%;bottom:-40%;width:640px;height:640px;background:radial-gradient(circle,rgba(52,211,153,.16),transparent 62%);z-index:-1}
+.net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px}
+.brand{font:700 1.4rem var(--serif);text-decoration:none}.brand b{color:var(--mint)}
+nav{display:flex;gap:26px;font-size:.95rem}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:#fff}
+.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:56px 24px 96px}
+.lead{font-size:1.18rem;color:var(--mut);margin:24px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.btn{display:inline-block;padding:15px 26px;border-radius:10px;font-weight:700;text-decoration:none;background:linear-gradient(90deg,var(--cy),var(--mint));color:#052018;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(34,211,238,.28)}
+.btn.o{background:transparent;color:var(--txt);border:1.5px solid var(--mut)}
+.btn.o:hover{border-color:#fff;box-shadow:none}
+.lk{font-weight:600;color:var(--txt);text-underline-offset:5px}
+
+/* transformation */
+.demo{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:0;align-items:center}
+.note{background:#fff1b8;color:#2b2410;font:.76rem/1.75 var(--mono);padding:18px 16px;border-radius:6px;transform:rotate(-3deg);box-shadow:0 18px 40px rgba(0,0,0,.4);position:relative;z-index:2}
+.note p{margin:0}
+.flow{position:absolute;left:34%;top:50%;width:18%;height:2px;background:repeating-linear-gradient(90deg,var(--cy) 0 6px,transparent 6px 12px);z-index:1}
+.doc{background:#fff;color:var(--dk);border-radius:10px;padding:22px 22px 18px;font-size:.86rem;line-height:1.5;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(34,211,238,.35);margin-left:-18px;transform:rotate(1.2deg)}
+.lh{font:700 1rem var(--serif);padding-bottom:9px;margin-bottom:12px;border-bottom:3px solid;border-image:linear-gradient(90deg,var(--cy),var(--mint)) 1}
+.r{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:5px 0}
+.r span{color:var(--dkm)}.r b{font-weight:600}
+.hi{display:inline-block;background:var(--dk);color:#fff;border-radius:4px;padding:0 9px;font-size:.78rem}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.r{opacity:0;animation:up .5s forwards}
+.r:nth-child(2){animation-delay:.5s}.r:nth-child(3){animation-delay:.9s}.r:nth-child(4){animation-delay:1.3s}.r:nth-child(5){animation-delay:1.7s}.r:nth-child(6){animation-delay:2.1s}
+.cap{font-size:.82rem;color:var(--mut);margin:20px 0 0;max-width:none;text-align:center}
+
+/* stats */
+.stats{background:var(--deep);color:var(--txt)}
+.stats .w{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:30px;padding-bottom:30px}
+.stats strong{display:block;font:700 1.9rem var(--serif)}
+.stats span{font-size:.9rem;color:var(--mut)}
+
+/* sections */
+section{padding:88px 0}
+.sub{color:var(--dkm);margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.tile{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:28px}
+.tile.big{grid-column:span 2;background:var(--ink);color:var(--txt);border:none;position:relative;overflow:hidden}
+.tile.big::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;background:radial-gradient(circle,rgba(34,211,238,.3),transparent 65%)}
+.tile.big p{color:var(--mut)}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;background:linear-gradient(135deg,var(--cy),var(--mint))}
+.ic svg{width:22px;height:22px;stroke:#052018;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile p{margin:8px 0 0;color:var(--dkm);font-size:.97rem}
+
+/* work */
+.work{background:#fff}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:40px;padding:36px;border-radius:20px;background:var(--paper);border:1px solid var(--rule)}
+.bars{display:grid;gap:14px}
+.bar{height:42px;border-radius:8px;display:flex;align-items:center;padding:0 14px;font-weight:700;font-size:.92rem}
+.bar.a{width:100%;background:#cbd5e4;color:var(--dk)}
+.bar.b{width:11%;min-width:92px;background:linear-gradient(90deg,var(--cy),var(--mint));color:#052018}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.mini div{padding:26px;border-radius:16px;border:1px solid var(--rule)}
+.mini p{margin:8px 0 14px;color:var(--dkm);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips i{font:normal .74rem var(--mono);padding:4px 10px;border-radius:99px;background:var(--paper);border:1px solid var(--rule);color:var(--dkm)}
+
+/* process */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:22px;left:44px;right:44px;height:2px;background:linear-gradient(90deg,var(--cy),var(--mint))}
+.steps li{counter-increment:s;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--mint);font:700 1.2rem var(--serif);margin-bottom:18px;position:relative;z-index:1}
+.steps p{color:var(--dkm);margin:8px 0 0}
+
+/* band, about, contact */
+.band{background:var(--ink);color:var(--txt);position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;left:-10%;top:-60%;width:620px;height:620px;background:radial-gradient(circle,rgba(34,211,238,.18),transparent 62%)}
+.band .w{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;position:relative}
+.band p{color:var(--mut);margin-top:14px}.band .r2{justify-self:end}
+.about .w{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about ul{list-style:none;margin:0;padding:0}
+.about li{padding:14px 0 14px 28px;border-bottom:1px solid var(--rule);position:relative}
+.about li::before{content:"";position:absolute;left:0;top:23px;width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--cy),var(--mint))}
+.contact{background:var(--deep);color:var(--txt);text-align:center}
+.contact p{margin:14px auto 28px;color:var(--mut)}
+.mail{font:700 clamp(1.5rem,4vw,2.6rem) var(--serif);text-decoration:none;word-break:break-all}
+footer{background:var(--ink);color:var(--mut);font-size:.9rem;padding:26px 0}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:900px){.hg,.feat,.band .w,.about .w{grid-template-columns:1fr}.grid,.mini,.steps{grid-template-columns:1fr}.tile.big{grid-column:auto}.stats .w{grid-template-columns:1fr 1fr}.steps::before{display:none}.band .r2{justify-self:start}nav{gap:16px}}
+@media(max-width:520px){nav a:nth-child(-n+2){display:none}.demo{grid-template-columns:1fr}.flow{display:none}.doc{margin:14px 0 0}.hg{padding-top:30px}}
+@media(prefers-reduced-motion:reduce){.r{animation:none;opacity:1}.btn{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+<symbol id="bill" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="flow" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="12" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8.5 6.5 15.5 11M8.5 17.5l7-4.5"/></symbol>
+</defs></svg>
+
+<div class="hero" id="top">
+  <svg class="net" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g stroke="#22d3ee" stroke-opacity=".18" fill="none"><path d="M0 520 220 430 400 560 640 470 900 590 1200 480"/><path d="M220 430 330 250 560 300 640 470"/><path d="M560 300 820 220 1000 330 900 590"/><path d="M820 220 1100 120"/></g>
+    <g fill="#34d399" fill-opacity=".6"><circle cx="220" cy="430" r="4"/><circle cx="330" cy="250" r="4"/><circle cx="560" cy="300" r="4"/><circle cx="640" cy="470" r="4"/><circle cx="820" cy="220" r="4"/><circle cx="1000" cy="330" r="4"/><circle cx="900" cy="590" r="4"/><circle cx="1100" cy="120" r="4"/></g>
+  </svg>
+  <header><div class="w">
+    <a class="brand" href="#top">Ops<b>x</b>labs</a>
+    <nav aria-label="Main"><a href="#build">What we build</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <div class="w hg">
+    <div>
+      <h1>Site notes in.<br><span class="g">Finished report out.</span></h1>
+      <p class="lead">Opsxlabs builds AI automation for teams buried in paperwork: reports, billing, follow-ups, and assistants that answer from your own documents. Built around your template. You approve before anything goes out.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:hassan@opsxlabs.com?subject=Free%20sample&amp;body=Hi%2C%0A%0AI%27d%20like%20a%20free%20sample.%20Here%20is%20one%20past%20set%20of%20notes%20or%20one%20document%3A">Get a free sample</a>
+        <a class="lk" href="#work">See what we've built</a>
+      </div>
+    </div>
+    <div>
+      <div class="demo" role="img" aria-label="Illustration: rough field notes become a finished tree risk assessment report">
+        <div class="note" aria-hidden="true"><p>red oak, front yd</p><p>42" dbh</p><p>root plate lifted</p><p>conks at base</p><p>driveway + play set</p><p>remove, 2 wks</p></div>
+        <div class="flow" aria-hidden="true"></div>
+        <div class="doc" aria-hidden="true">
+          <div class="lh">Your letterhead here</div>
+          <div class="r"><span>Tree</span><b>Red oak, 42 in. DBH</b></div>
+          <div class="r"><span>Defects</span><b>Root plate lift, basal conks</b></div>
+          <div class="r"><span>Targets</span><b>Driveway, play structure</b></div>
+          <div class="r"><span>Risk</span><b><span class="hi" style="color:#fff">High</span></b></div>
+          <div class="r"><span>Action</span><b>Remove within 2 weeks</b></div>
+        </div>
+      </div>
+      <p class="cap">Illustration with sample data. Your report uses your own template.</p>
+    </div>
+  </div>
+</div>
+
+<div class="stats"><div class="w">
+  <div><strong class="g">45 to 5 min</strong><span>per report, for an Ontario arborist</span></div>
+  <div><strong>5+ years</strong><span>building LLM systems</span></div>
+  <div><strong>12+ years</strong><span>leading sales and marketing teams</span></div>
+  <div><strong>You approve</strong><span>everything before it goes out</span></div>
+</div></div>
+
+<section id="build"><div class="w">
+  <h2>What we build</h2>
+  <p class="sub">Small, practical automations that take repetitive admin off your plate, on your templates.</p>
+  <div class="grid">
+    <div class="tile big"><div class="ic"><svg><use href="#doc"/></svg></div><h3>Report automation</h3><p>Field notes and photos become a finished, branded report in your format, with your credentials and wording. The most requested thing we build, and the fastest to show you.</p></div>
+    <div class="tile"><div class="ic"><svg><use href="#bill"/></svg></div><h3>Billing and reminders</h3><p>Invoices and payment reminders that send themselves, on your schedule.</p></div>
+    <div class="tile"><div class="ic"><svg><use href="#chat"/></svg></div><h3>Document assistants</h3><p>A chatbot that answers from your own files and shows the source.</p></div>
+    <div class="tile"><div class="ic"><svg><use href="#bolt"/></svg></div><h3>Lead follow-up</h3><p>Instant replies and booking, so no enquiry goes cold.</p></div>
+    <div class="tile"><div class="ic"><svg><use href="#flow"/></svg></div><h3>Multi-step AI workflows</h3><p>Agents for research, compliance checks and intake that hand clean results to your team.</p></div>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="w">
+  <h2>Work we've shipped</h2>
+  <div class="feat">
+    <div><h3>Arborist report generator</h3><p style="margin-top:10px;color:var(--dkm)">Site notes and photos go in. A finished report in the arborist's own template comes out the same day, not after hours. Built for a Canadian arborist.</p></div>
+    <div class="bars" role="img" aria-label="Report time before: 45 minutes. After: under 5 minutes.">
+      <div class="bar a">Before: 45 min</div><div class="bar b">5 min</div>
+    </div>
+  </div>
+  <div class="mini">
+    <div><h3>Club billing automation</h3><p>Member bills generated and emailed from a script, with payment reminders, for a members' club in Pakistan.</p><div class="chips"><i>Python</i><i>Email</i><i>Scheduling</i></div></div>
+    <div><h3>Document Q&amp;A assistant</h3><p>Reads a company's documents and answers questions with the source attached.</p><div class="chips"><i>RAG</i><i>Supabase</i><i>pgvector</i></div></div>
+    <div><h3>Haduta</h3><p>A wedding planning app built and launched solo, from branding to a live backend. See <a href="https://haduta.app">haduta.app</a>.</p><div class="chips"><i>Product</i><i>Backend</i><i>Launch</i></div></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="w">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Send one real sample</h3><p>One set of notes, one invoice or one document. No software to learn.</p></li>
+    <li><h3>See it done your way</h3><p>We turn it into a finished result in your template, free, so you can judge it yourself.</p></li>
+    <li><h3>Approve and go live</h3><p>If it's right, we set it up and hand it over. You review before anything goes out.</p></li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="w">
+  <div><h2>Need build capacity?</h2><p>Agencies, integrators and prime contractors: we take on AI, RAG and document-automation work under your brand. NDA friendly.</p></div>
+  <div class="r2"><a class="btn o" href="mailto:hassan@opsxlabs.com?subject=Partnership%20enquiry">Talk about a project</a></div>
+</div></section>
+
+<section class="about" id="about"><div class="w">
+  <div><h2>About Opsxlabs</h2>
+    <p style="margin-top:16px">Opsxlabs is an AI automation studio. We design, build and support systems that take repetitive paperwork off small businesses, agencies and public-sector teams.</p>
+    <p>Our work is led by founder Hassan Yousafzai: an MS in computer science, 5+ years building LLM systems, and 12+ years running sales and marketing teams. That mix is why we scope for business outcomes, not demos.</p>
+    <p>Remote-first studio working with clients across North America. <a href="https://www.linkedin.com/in/hassan-yousafzai/">LinkedIn</a></p></div>
+  <ul><li>Built around your template, not ours</li><li>A person approves everything before it goes out</li><li>Clear scope, NDA friendly</li><li>Documented and handed over, so you're never locked in</li></ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="w">
+  <h2>Send us one set of notes.</h2>
+  <p>We'll turn it into a finished report, invoice run or answer set, free. Then you decide.</p>
+  <a class="mail g" href="mailto:hassan@opsxlabs.com">hassan@opsxlabs.com</a>
+</div></section>
+
+<footer><div class="w"><span>&copy; 2026 Opsxlabs</span><span>AI automation for paperwork-heavy teams</span></div></footer>
+</body>
+</html>
