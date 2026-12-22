@@ -103,6 +103,7 @@ section{padding:88px 0}
 .contact{background:var(--deep);color:var(--txt);text-align:center}
 .contact p{margin:14px auto 28px;color:var(--mut)}
 .mail{font:700 clamp(1.5rem,4vw,2.6rem) var(--serif);text-decoration:none;word-break:break-all}
+.copy{margin-top:24px;background:transparent;color:var(--txt);border:1.5px solid var(--mut);border-radius:10px;padding:11px 20px;font:600 .95rem var(--sans);cursor:pointer}.copy:hover{border-color:#fff}.copy:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
 footer{background:var(--ink);color:var(--mut);font-size:.9rem;padding:26px 0}
 footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:900px){.hg,.feat,.band .w,.about .w{grid-template-columns:1fr}.grid,.mini,.steps{grid-template-columns:1fr}.tile.big{grid-column:auto}.stats .w{grid-template-columns:1fr 1fr}.steps::before{display:none}.band .r2{justify-self:start}nav{gap:16px}}
@@ -183,7 +184,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </div>
   </div>
   <div class="mini">
-    <div><h3>Club billing automation</h3><p>Member bills generated and emailed from a script, with payment reminders, for a members' club in Pakistan.</p><div class="chips"><i>Python</i><i>Email</i><i>Scheduling</i></div></div>
+    <div><h3>Club billing automation</h3><p>Member bills generated and emailed from a script, with payment reminders, for a members' club.</p><div class="chips"><i>Python</i><i>Email</i><i>Scheduling</i></div></div>
     <div><h3>Document Q&amp;A assistant</h3><p>Reads a company's documents and answers questions with the source attached.</p><div class="chips"><i>RAG</i><i>Supabase</i><i>pgvector</i></div></div>
     <div><h3>Haduta</h3><p>A wedding planning app built and launched solo, from branding to a live backend. See <a href="https://haduta.app">haduta.app</a>.</p><div class="chips"><i>Product</i><i>Backend</i><i>Launch</i></div></div>
   </div>
@@ -215,8 +216,15 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <h2>Send us one set of notes.</h2>
   <p>We'll turn it into a finished report, invoice run or answer set, free. Then you decide.</p>
   <a class="mail g" href="mailto:hassan@opsxlabs.com">hassan@opsxlabs.com</a>
+  <div><button class="copy" type="button" id="copy">Copy email address</button></div>
 </div></section>
 
 <footer><div class="w"><span>&copy; 2026 Opsxlabs</span><span>AI automation for paperwork-heavy teams</span></div></footer>
+<script>
+document.getElementById('copy').addEventListener('click',function(){var b=this,t='hassan@opsxlabs.com';
+function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy email address'},2000)}
+function fb(){var i=document.createElement('input');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(i)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}});
+</script>
 </body>
 </html>
